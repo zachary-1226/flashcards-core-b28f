@@ -1,0 +1,17 @@
+<!-- cards/templates/cards/navigation.html -->
+<!-- The page's navigation menu -->
+{% load cards_tags %}
+{% load group_tags %}
+{% load static %}
+
+<nav>
+    <div>
+        <a role="button" class="theme-toggler">☀️ Light Theme</a>
+    </div>
+    <div>
+        {% groups_as_links %}
+    </div>
+    <div>
+        {% boxes_as_links %}
+    </div>
+</nav>
